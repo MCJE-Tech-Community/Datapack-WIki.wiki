@@ -1,9 +1,9 @@
 # Minecraft JE Command Note
 
 ## :sunglasses:コマンドメモ
-### 1. **装飾品**  
+### 1. **[装飾品](https://github.com/RuskEocssar/Minecraft-JE-Command-Note/tree/main/01_decorations/data)**  
 　コマンドを使って召喚する、家具やアマスタポーズなどのエンティティを使った小物。  
-  [イス1](01_decorations/data/110_chair/functions/chair01_put.mcfunction)
+
 ### 2. 検知  
 　攻撃検知やクリック検知、視線先ブロック検知などの検知に関するコマンド  
 ### 3. 計算  
