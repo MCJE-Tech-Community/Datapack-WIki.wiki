@@ -1,4 +1,4 @@
-# MC Command Note
+# Minecraft JE Command Note
 ## :sunglasses:コマンドメモ
 ### 1. **装飾品**  
 　コマンドを使って召喚する、家具やアマスタポーズなどのエンティティを使った小物。  
