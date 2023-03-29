@@ -1,4 +1,4 @@
-# Command Note
+# [Command Note](Home)
 ## :sunglasses:コマンドメモ
 ### 1. **装飾品**  
 　コマンドを使って召喚する、家具やアマスタポーズなどのエンティティを使った小物。  
