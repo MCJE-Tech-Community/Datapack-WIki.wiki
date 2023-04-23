@@ -4,25 +4,23 @@
 (なんかいい感じのコマンドっぽいGIFをここに貼る予定)
 
 
-## :sunglasses:コマンドメモ
+## 😎 コマンドメモ
 
 ### 1. 🎚️ [検知](01.Detections)  
 　攻撃検知やクリック検知、視線先ブロック検知などの検知に関するコマンド。  
    1. 👀 [何かをしたときにコマンドを実行](01.Detections#run_commands_when_do_something)  
-   1. ⚔️ [攻撃先やクリック先の探査](01.Detections#find_attacked_or_clicked_target)  
-   1. 👉 [視線上のエンティティの探査](01.Detections#find_facing_entity)  
-   1. 👇 [視線上のブロックの探査](01.Detections#find_facing_block)    
+   1. ⚔️ [攻撃先やクリック先の検知](01.Detections#find_attacked_or_clicked_target)  
+   1. 👉 [視線上のエンティティの検知](01.Detections#find_facing_entity)  
+   1. 👇 [視線上のブロックの検知](01.Detections#find_facing_block)    
 
 ### 2. 🧮 [計算](02.Calculations)  
-　sinやcosなどの関数から、座標計算などの計算に関するコマンド  
+　sinやcosなどの関数から、座標計算などの計算に関するコマンド。  
 
 ### 3. 🦜 [エンティティ](03.Entity)  
-　tp、displayエンティティなどのエンティティに関するコマンド  
+　tp、紐づけ、displayエンティティなどのエンティティに関するコマンド。  
    1. 🧱 [ディスプレイエンティティについて](03.Entity#display_entity)  
-   1. 🚗 [エンティティを滑らかに動かす](03.Entity#move_entity)  
    1. 👪 [エンティティ同士の紐づけ/グループ化](03.Entity#association)  
-   1. [--](#)  
-   1. [--](#)  
+   1. 🚗 [エンティティを滑らかに動かす](03.Entity#move_entity)  
 
 ### 7. 🎄 [装飾品](07.Decorations)
 　コマンドを使って召喚する、家具やアマスタポーズなどのエンティティを使った小物。  
@@ -34,14 +32,18 @@
    1. 🖊️ [小物](07.Decorations#items)  
 
 ### 8. [小ネタ/その他](08.Others)  
-　そのほか小ネタなど  
+　そのほか小ネタなど。  
+
 ### 9. [使用例](09.Samples)  
-　これらのコマンドを用いて作る例  
+　これらのコマンドを用いて作る例。  
 
-## :monocle_face:検証メモ  
+
+## 🧐 検証メモ  
+
 ### 10. [仕様/バグ検証](10.Specifications)  
-　個人的に気になって調べた仕様などのメモ
-### 11. [負荷検証](11.Benchmark)  
-　個人的に気になって調べた負荷に関するメモ
+　個人的に気になって調べた仕様などのメモ。  
 
-## :bow:参考
+### 11. [負荷検証](11.Benchmark)  
+　個人的に気になって調べた負荷に関するメモ。  
+
+## 🙇 参考  
