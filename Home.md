@@ -7,7 +7,7 @@
 ## :sunglasses:コマンドメモ
 ### 1. [[装飾品|01.Decorations]]
 　コマンドを使って召喚する、家具やアマスタポーズなどのエンティティを使った小物。  
-   [使い方](01.Decorations/#how_to_use)
+   [使い方](01.Decorations#how_to_use)
 ### 2. [[検知|02.Detections]]  
 　攻撃検知やクリック検知、視線先ブロック検知などの検知に関するコマンド  
 ### 3. [[計算|03.Calculations]]  
