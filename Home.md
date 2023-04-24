@@ -1,4 +1,4 @@
-# Minecraft JE Command Note
+# Minecraft JE Technical Note
 　ここでは、Minecraft Java Editionでのコマンドやリソパなど技術的なネタの紹介や解説を(私のできる範囲で)していこうと思います。Minecraftでゲームや配布マップを作ったりするときによく使う技術をメインに扱っていく予定です。半分自分用のメモとして作っているものなのでわかりにくい点も多いと思いますがご容赦ください。
 
 (なんかいい感じのコマンドっぽいGIFをここに貼る予定)

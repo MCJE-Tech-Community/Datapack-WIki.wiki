@@ -1,4 +1,4 @@
-# [Command Note](Home)
+# [Technical Note](Home)
 ## 😎 コマンドメモ
 ### 1. [検知](01.Detections)  
 　攻撃検知やクリック検知、視線先ブロック検知などの検知に関するコマンド。  
