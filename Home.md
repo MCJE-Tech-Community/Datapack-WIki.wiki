@@ -1,4 +1,4 @@
-# Minecraft JE Technical Note
+# Minecraft JE Datapack Wiki
 　ここでは、Minecraft Java Editionでのコマンドやリソパなど技術的なネタの紹介や解説を(できる範囲で)していこうと思います。Minecraftでゲームや配布マップを作ったりするときによく使う技術をメインに扱っていく予定です。
 
 (なんかいい感じのコマンドっぽいGIFをここに貼る予定)
