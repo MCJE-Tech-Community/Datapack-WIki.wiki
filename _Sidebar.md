@@ -1,4 +1,4 @@
-# [Technical Note](Home)
+# [Datapack WIki](Home)
 ## 😎 コマンドメモ
 
 ### 1. 🎚️ 検知
