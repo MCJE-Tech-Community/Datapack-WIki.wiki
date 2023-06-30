@@ -10,7 +10,7 @@
    1. [**NBTのみを用いたカウンター**](02.001.Counter-using-only-NBT)
    2. [**NaNを作る**](02.002.Make-NaN)
    3. [**スコアの32項XOR**](02.003.32ary-xor-over-scores)
-   4. [**スコアでランダムアクセス可能なデータ構造**](02.004.Random-accessible-data-structure-by-score)
+   4. [**ランダムアクセスデータ構造**](02.004.Random-access-data-structure)
 
 ### 3. 🦜 エンティティ
 　tp、紐づけ、displayエンティティなどのエンティティに関するコマンド。
