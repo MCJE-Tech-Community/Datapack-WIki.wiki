@@ -14,8 +14,8 @@
 ### Tech Shares
 - [Resourcepack Wiki](https://github.com/MCJE-Tech-Shares/Resourcepack-Wiki) : ここと同じように、リソースパックに関する紹介や解説を行うwikiです。(未着手)
 
-### Minecraft 公式wiki
-Minecraftの公式が提供しているwiki。技術解説というよりはコマンドの仕様や構文などが一通り掲載されている。基本的に日本語版より英語版の方が更新が早い。
+### Minecraft wiki -Fandom
+Minecraftについてのいろんな情報が集約しているインターナショナルなでかいwiki。技術解説というよりはコマンドの仕様や構文などが一通り掲載されている。基本的に日本語版より英語版の方が更新が早い。
 
 ▼日本語記事
 - [コマンド](https://minecraft.fandom.com/ja/wiki/コマンド) : コマンド一覧と仕様の詳細がみれる記事。
