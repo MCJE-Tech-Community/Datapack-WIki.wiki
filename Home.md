@@ -1,6 +1,4 @@
 # 🦀 Minecraft JE Datapack Wiki
-　
-
 　ここでは、Minecraft Java Editionでのでデータパックやコマンドなど技術的なネタの紹介や解説をしていこうと思います。  
 
 ### 📖 [記事一覧](_Sidebar.md)
