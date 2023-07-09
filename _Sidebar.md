@@ -4,9 +4,9 @@
 ### 1. 🎚️ 検知
 　攻撃検知やクリック検知、視線先ブロック検知などの検知に関するコマンド。
    1. [**攻撃先やクリック先の検知**](01.001.Find-attacked-or-clicked-target)
-   2. [**視線先のブロックやエンティティの探査**]()
-   3. [**進捗と二進数idを用いた対象探査**](01.002.Binary-access-with-advancement)
-   4. [**進捗を使ったボタン/レバー右クリック検知**](01.003.Trigger-from-clicking-block)
+   2. [**視線先のブロックやエンティティの探査**](01.002.Explore-objects-on-sight-line)
+   3. [**進捗と二進数idを用いた対象探査**](01.003.Binary-access-with-advancement.md)
+   4. [**進捗を使ったボタン/レバー右クリック検知**](01.004.Trigger-from-clicking-block)
 
 ### 2. 🧮 計算
 　sinやcosなどの関数から、座標計算などの計算に関するコマンド。
