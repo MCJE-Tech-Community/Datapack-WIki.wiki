@@ -30,7 +30,6 @@
 　そのほか小ネタなど。
    1. [**クラッシュさせる**](08.001.Crash)
    2. [**set操作で要素を追加する**](08.002.Append-by-set)
-   3. [**脱関数化によって第一級関数をエミュレートする**](08.003.Emulate-first-class-functions-via-defunctionalization)
 
 ### 9. 使用例
 　これらのコマンドを用いて作る例。
