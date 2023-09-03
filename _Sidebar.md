@@ -45,9 +45,10 @@
 
 ### 11. 負荷検証
 　個人的に気になって調べた負荷に関するメモ。
-   1. [**mchを使ったベンチマーク**](11.001.Benchmark)
-   2. [**コマンドのエイリアスのオーバーヘッド**](11.002.Overheads-of-alias)
-   3. [**`/execute run`のオーバーヘッド**](11.003.Overhead-of-execute-run)
+   1. [**mchを使ったベンチマーク 1**](11.001.Benchmark1)
+   2. [**mchを使ったベンチマーク 2**](11.004.Benchmark2)
+   3. [**コマンドのエイリアスのオーバーヘッド**](11.002.Overheads-of-alias)
+   4. [**`/execute run`のオーバーヘッド**](11.003.Overhead-of-execute-run)
 
 
 ## 🛠️ ツール
