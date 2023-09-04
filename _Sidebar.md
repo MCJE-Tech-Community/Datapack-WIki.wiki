@@ -30,7 +30,6 @@
 　そのほか小ネタなど。
    1. [**クラッシュさせる**](08.001.Crash)
    2. [**set操作で要素を追加する**](08.002.Append-by-set)
-   3. [**脱関数化によって第一級関数をエミュレートする**](08.003.Emulate-first-class-functions-via-defunctionalization)
 
 ### 9. 使用例
 　これらのコマンドを用いて作る例。
@@ -46,9 +45,10 @@
 
 ### 11. 負荷検証
 　個人的に気になって調べた負荷に関するメモ。
-   1. [**mchを使ったベンチマーク**](11.001.Benchmark)
-   2. [**コマンドのエイリアスのオーバーヘッド**](11.002.Overheads-of-alias)
-   3. [**`/execute run`のオーバーヘッド**](11.003.Overhead-of-execute-run)
+   1. [**mchを使ったベンチマーク 1**](11.001.Benchmark1)
+   2. [**mchを使ったベンチマーク 2**](11.004.Benchmark2)
+   3. [**コマンドのエイリアスのオーバーヘッド**](11.002.Overheads-of-alias)
+   4. [**`/execute run`のオーバーヘッド**](11.003.Overhead-of-execute-run)
 
 
 ## 🛠️ ツール
